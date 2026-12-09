@@ -1,0 +1,5 @@
+Design,Cp,Power (kW),Torque (kN m),Thrust (kN),Mean L/D (outer),% of Betz limit,Max AoA outer (deg),Max stress (MPa),Mass (kg),Feasible,Fitness,Converged
+1 Baseline,0.419,1289.9,737.6,196.2,55.6,70.7,8.3,49.5,8105,True,0.419,True
+2 Wide chord,0.4343,1337.0,764.5,212.2,56.5,73.3,6.4,30.0,11005,True,0.4343,True
+3 Slim high-twist,0.3398,1046.3,598.3,141.7,52.4,57.3,9.2,123.7,3985,False,-0.134,True
+AI-optimized,0.4558,1403.2,802.4,238.7,62.2,76.9,7.6,52.2,9094,True,0.4558,True
